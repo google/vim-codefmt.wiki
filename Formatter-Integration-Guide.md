@@ -11,7 +11,7 @@ TODO: Details
 ## Adding a formatter into codefmt directly
 The first step for integrating a new formatter with codefmt directly is always to file a feature request for your formatter at https://github.com/google/vim-codefmt/issues if one hasn't already been filed.
 
-Next, read through `:help codefmt`, have a look at the other formatters implemented in [autoload/codefmt.vim] for inspiration, and get started implementing the formatter API.
+Next, read through `:help codefmt`, have a look at the other formatters implemented in autoload/codefmt.vim for inspiration, and get started implementing the formatter API.
 
 TODO: Specifics
 
